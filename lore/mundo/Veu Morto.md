@@ -23,3 +23,5 @@ Próximo ao [[Véu Morto]]:
 - emoções violentas aumentam;
 - sonhos se tornam perturbadores;
 - e alguns indivíduos começam a perder identidade.
+  
+  ![[veu-morto-concept-1.png]]

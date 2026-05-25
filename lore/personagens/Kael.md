@@ -50,3 +50,6 @@ Exemplos:
   
 [[Kael]] é poderoso porque:
 > não restou humanidade suficiente nele para o abismo destruir.
+
+![[concept-kael-1.png]]
+![[concept-kael-2.png]]
